@@ -104,7 +104,7 @@ RUN_PREDICTION_PRE = False   # True → predict buildings on the pre-event image
 RUN_PREDICTION_POST = False  # True → predict buildings on the post-event image
 ```
 
-**Before you train the model or run a prediction, set the matching switch to `True`.** If the saved model or results do not exist yet (e.g. on a fresh clone), all three switches must be `True` on the first run.
+**Before you train the model or run a prediction, set the matching switch to `True`.** If the saved model or results do not exist yet.
 
 ---
 
