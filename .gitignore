@@ -6,6 +6,12 @@ venv/
 .vscode/
 
 data/
-results/
 models/**/*.pth
 
+# results: ignore everything except the files listed below
+results/*
+!results/threshold_sensitivity.csv
+!results/prediction_pre.gpkg
+!results/prediction_post.gpkg
+!results/buildings_overlap.gpkg
+!results/buildings_flood_status.gpkg
