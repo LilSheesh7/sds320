@@ -2,7 +2,7 @@
 
 **SDS320 · Simon Rüegg · December 2026**
 
-This project trains a deep-learning model to detect buildings on very high resolution satellite images and uses it to estimate how many buildings were destroyed by the floods and mudflows along the shoreline of Lake Kivu in late spring 2023. Buildings are detected on a pre-event and a post-event image. The two predictions are compared to find destroyed buildings, and the economic damage is estimated from the destroyed building area.
+This project trains a deep-learning model to detect buildings on very high resolution satellite images and uses it to estimate how many buildings were destroyed by the floods and mudflows along the shoreline of Lake Kivu in May 2023. Buildings are detected on a pre-event and a post-event image. The two predictions are compared to find destroyed buildings, and the economic damage is estimated from the destroyed building area.
 
 ---
 
@@ -104,7 +104,7 @@ RUN_PREDICTION_PRE = False   # True → predict buildings on the pre-event image
 RUN_PREDICTION_POST = False  # True → predict buildings on the post-event image
 ```
 
-**Before you train the model or run a prediction, set the matching switch to `True`.** If the saved model or results do not exist yet.
+**Before you train the model or run a prediction, set the matching switch to `True`.** If you want to use the already trained model and/or the runt prediction keep the switch to `False`
 
 ---
 
@@ -126,7 +126,7 @@ RUN_PREDICTION_POST = False  # True → predict buildings on the post-event imag
 
 - With an overlap threshold of **1 %**, about **580 buildings** were classified as destroyed, with a total area of about **30,000 m²** (median building size ~45 m²).
 - Depending on the building valuation used, the estimated damage to buildings is between **USD 680,000 and USD 3,870,000**:
-  - RD Congo Cluster Abris: ~USD 20/m² material cost + 30 % labour and support (likely an underestimate)
+  - RD Congo Cluster Abris: ~USD 20/m² material cost + 30 % support costs (likely an underestimate)
   - Global Earthquake Model (OpenQuake): ~USD 130/m² (likely an overestimate, includes urban buildings)
 
 Main output files in `results/`:
