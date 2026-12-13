@@ -24,6 +24,7 @@ dependencies:
 
   # Visualisation and interactive maps
   - matplotlib
+  - matplotlib-scalebar
   - leafmap
   - ipyleaflet         # backend for leafmap.leafmap (interactive split maps)
   - localtileserver    # needed by leafmap for add_raster()
