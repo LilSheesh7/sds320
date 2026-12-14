@@ -151,7 +151,10 @@ Main output files in `results/`:
 
 ## References
 
+- Cluster Abris & AME RDC. (2024). Note d'orientation sur la typologie « construction locale » Shelter Cluster. https://s3.eu-west-1.amazonaws.com/sheltercluster.org/public/docs/RDC%20Cluster%20Abri%26AME_Construction%20locale_VFDec2024.pdf
+
+- GEM Foundation. (2026). Democratic Republic of the Congo exposure model (Global Risk Model Documentation v2026.0.0). Retrieved December 9, 2026, from https://docs.openquake.org/global_risk_model/exposure/Africa/Democratic_Republic_of_the_Congo/README.html
+
 - Vantor Open Data Program – pre- and post-event satellite imagery
-- Global Earthquake Model – Exposure model DR Congo: https://docs.openquake.org/global_risk_model/exposure/Africa/Democratic_Republic_of_the_Congo/README.html
-- RDC Cluster Abri & AME – Construction locale (Dec 2024): https://s3.eu-west-1.amazonaws.com/sheltercluster.org/public/docs/RDC%20Cluster%20Abri%26AME_Construction%20locale_VFDec2024.pdf
-- geoai: https://opengeoai.org
+
+- Wu, Q. (2026). GeoAI: A Python package for integrating artificial intelligence with geospatial data analysis and visualization. Journal of Open Source Software, 11(118), 9605. https://doi.org/10.21105/joss.09605
