@@ -58,7 +58,7 @@ conda env update -f environment.yml --prune
 ### Satellite images
 The images come from **Vantor's Open Data Program**, which provides pre- and post-disaster imagery. A (free) Vantor account is needed to download them. This project uses the **visual (RGB)** images. Multispectral and panchromatic images of the same area and dates are also available.
 
-The data can be found on Vantor's Discovery page (https://xpress.maxar.com/) then under Vantor's Open Data Events under Kalehe DRC Flooding 2023 tag. Download the correct tiles with the correct Quad Key.
+The data can be found on Vantor's Discovery page (https://xpress.maxar.com/) then under Vantor's Open Data Events under Kalehe DRC Flooding 2023 tag. To download the data an account on Vantor's site is needed. Download the correct tiles with the correct Quad Key. 
 
 Place the downloaded files in `data/raw/raster/`:
 
