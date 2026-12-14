@@ -28,7 +28,7 @@ SDS320/
 └── results/                      # predictions, building status, threshold sensitivity, figures
 ```
 
-All paths in the notebook are relative (`../data/...`), so the notebook must be started from inside its own folder.
+All paths in the notebook are relative (`../data/...`), so the notebook must be started from inside its own folder. **Use the notebook "sds320_project.ipynb" to replicate this work.**
 
 ---
 
